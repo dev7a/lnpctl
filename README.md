@@ -54,7 +54,7 @@ created. Upgrading does not replace the executable staged in existing backups.
 
 1. Open the [v0.1.4 release](https://github.com/dev7a/lnpctl/releases/tag/v0.1.4) and download `lnpctl-0.1.4-macos-arm64.dmg` and `SHA256SUMS` into the same folder.
 2. In Terminal, change to that folder and run `shasum -a 256 -c SHA256SUMS`. Continue only if the DMG reports `OK`.
-3. Open the DMG in Finder. It contains the Developer ID signed executable, MIT license, and installation notes. The DMG is notarized by Apple and has a stapled ticket.
+3. Open the DMG in Finder. It contains the Developer ID signed executable, MIT license, and installation notes. The DMG is notarized, with its ticket stapled to it.
 4. Copy the executable to a directory you own:
 
    ```sh
